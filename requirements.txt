@@ -1,0 +1,50 @@
+# ========================================
+# ESG Copilot Backend - Dependencies
+# ========================================
+
+# Core Python Libraries
+python-dateutil>=2.8.2
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+openpyxl>=3.1.0  # Excel file support
+
+# PDF Processing
+PyPDF2>=3.0.0
+pdf2image>=1.16.3  # Requires poppler-utils
+PyMuPDF>=1.23.0  # Alternative PDF library (fitz)
+Pillow>=10.0.0  # Image processing
+
+# Google Gemini API
+google-generativeai>=0.3.0
+
+# Web Framework (for future API)
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.0.0
+
+# Database (for future persistence)
+sqlalchemy>=2.0.0
+alembic>=1.12.0  # Database migrations
+
+# Utilities
+python-dotenv>=1.0.0  # Environment variable management
+tenacity>=8.2.0  # Retry logic
+
+# Logging and Monitoring
+structlog>=23.2.0  # Structured logging
+
+# Testing (development)
+pytest>=7.4.0
+pytest-cov>=4.1.0
+pytest-asyncio>=0.21.0
+
+# Code Quality (development)
+black>=23.11.0
+flake8>=6.1.0
+mypy>=1.7.0
+
+# Documentation (development)
+sphinx>=7.2.0
+sphinx-rtd-theme>=2.0.0
